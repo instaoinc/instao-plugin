@@ -67,9 +67,5 @@ submission are outside this version.
 - [Plugin privacy policy](https://www.instao.fr/confidentialite-plugin-instao)
 - [Terms](https://www.instao.fr/conditions-generales)
 
-The square `assets/logo-plated.svg` places the original Instao mark on a white
-background for listings that require a background plate. A public logo URL is
-[available from the repository](https://raw.githubusercontent.com/instaoinc/instao-plugin/main/plugins/instao/assets/logo-plated.svg).
-
 The distributed plugin files are licensed under [MIT](LICENSE). The hosted
 backend and consultation documents are not included in this software license.
