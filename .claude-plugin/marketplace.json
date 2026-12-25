@@ -9,7 +9,7 @@
   "plugins": [
     {
       "name": "instao",
-      "source": "./plugins/instao"
+      "source": "./plugins/instao-claude"
     }
   ]
 }

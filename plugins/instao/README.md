@@ -7,15 +7,10 @@ and evidence-based qualification; it does not submit bids or contact buyers.
 
 ## Package and connection
 
-This folder is the plugin root. It includes portable Agent Plugins manifests,
-Codex, Claude and Cursor compatibility manifests, the skill and brand assets.
-Remote MCP tools connect to `https://api.instao.fr/instao-mcp/mcp` using HTTP,
-without authentication. No server runtime or private credentials are packaged.
-
-For a repository-backed Claude submission, select `plugins/instao` as the plugin
-path. The repository-root `.claude-plugin/marketplace.json` and
-`.cursor-plugin/marketplace.json` catalogs point to the same folder; the existing
-Codex `.agents/plugins/marketplace.json` catalog remains available.
+The Claude marketplace and directory use `plugins/instao-claude`. Codex, Cursor
+and portable clients use `plugins/instao`. Both packages include the same skill
+and connect to the hosted MCP service over HTTPS without authentication.
+Neither package includes server code or private credentials.
 
 In Claude Code 2.1.275 or later, install directly:
 
